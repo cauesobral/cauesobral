@@ -29,8 +29,8 @@ USUARIO = "cauesobral"
 
 # cor: destaque; fundo: preto do tema; papel: claro; brilho: detalhe raro
 TEMAS = {
-    "p5": {"cor": "#E3000F", "sombra": "#8E0009", "fundo": "#000000", "papel": "#FFFFFF", "brilho": "#FFE600", "frase": "Take your time"},
-    "p3": {"cor": "#1269E0", "sombra": "#0A2F7A", "fundo": "#030B22", "papel": "#FFFFFF", "brilho": "#7DF0FF", "frase": "Burn my dread"},
+    "p5": {"cor": "#E3000F", "sombra": "#8E0009", "fundo": "#000000", "papel": "#FFFFFF", "brilho": "#FFE600", "frase": "Take your time", "lua": False},
+    "p3": {"cor": "#1269E0", "sombra": "#0A2F7A", "fundo": "#030B22", "papel": "#FFFFFF", "brilho": "#7DF0FF", "frase": "Go Beyond!", "lua": True},
 }
 T = dict(TEMAS["p3"])
 
@@ -186,7 +186,7 @@ def desenho_mascara():
     f, p, c = T["fundo"], T["papel"], T["cor"]
     chama = "M34 -34C70 -48 60 -86 44 -112C44 -92 30 -92 28 -112C14 -92 22 -72 10 -58C6 -44 18 -34 34 -34Z"
     lua = "M52 -52A34 34 0 1 1 30 -112A27 27 0 0 0 52 -52Z"
-    alto = f'<path fill="{T["brilho"]}" d="{lua}"/>' if T["frase"] == "Burn my dread" else f'<path fill="{c}" d="{chama}"/>'
+    alto = f'<path fill="{T["brilho"]}" d="{lua}"/>' if T["lua"] else f'<path fill="{c}" d="{chama}"/>'
     return (alto
             + f'<path fill="{p}" stroke="{f}" stroke-width="3" d="M-74 -46L-40 -34L0 -26L40 -34L74 -46L70 2L46 32L16 26L0 6L-16 26L-46 32L-70 2Z"/>'
             + poli([(-58, -20), (-16, -6), (-24, 12), (-46, 12)], f) + poli([(58, -20), (16, -6), (24, 12), (46, 12)], f)
@@ -223,13 +223,13 @@ def banner():
         + nome1 + nome2
         + '<g transform="rotate(-2 660 366)">'
         + poli([(470, 338), (892, 334), (880, 390), (478, 386)], T["papel"])
-        + texto("Full stack com foco em back-end Java", 680, 374, 34, T["fundo"], CORPO, "meio", 388)
+        + texto("Engenheiro de software full stack", 680, 374, 34, T["fundo"], CORPO, "meio", 388)
         + "</g>")
     css = ("@keyframes l{0%{transform:scale(1.3) rotate(10deg)}100%{transform:none}}"
            "@keyframes r{to{transform:rotate(360deg)}}"
            ".l{transform-box:fill-box;transform-origin:center;animation:l .28s cubic-bezier(.2,1.4,.5,1) both}"
            ".r{transform-origin:215px 215px;animation:r 120s linear infinite}")
-    salvar("banner", w, h, corpo, "Cauê Sobral, desenvolvedor full stack com foco em back-end Java", css)
+    salvar("banner", w, h, corpo, "Cauê Sobral, engenheiro de software full stack", css)
 
 
 def titulo(arquivo, s, semente):
@@ -272,11 +272,13 @@ def projeto(arquivo, nome, linhas, stack, semente, cor=None):
 
 def tecnologias():
     grupos = [
-        ("Linguagens", [("openjdk", "Java"), ("python", "Python"), ("cplusplus", "C++"), ("c", "C")]),
-        ("Back-end", [("spring", "Spring"), ("hibernate", "Hibernate"), ("apachemaven", "Maven"), ("fastapi", "FastAPI"), ("rabbitmq", "RabbitMQ")]),
-        ("Front-end", [("react", "React"), ("typescript", "TypeScript"), ("javascript", "JavaScript")]),
+        ("Linguagens", [("openjdk", "Java"), ("typescript", "TypeScript"), ("python", "Python"), ("javascript", "JavaScript"), ("cplusplus", "C++"), ("c", "C")]),
+        ("Back-end", [("spring", "Spring"), ("hibernate", "Hibernate"), ("apachemaven", "Maven"), ("fastapi", "FastAPI"), ("pydantic", "Pydantic"), ("rabbitmq", "RabbitMQ")]),
+        ("Front-end", [("react", "React"), ("reactquery", "React Query"), ("tailwindcss", "Tailwind"), ("vite", "Vite")]),
         ("Dados", [("postgresql", "PostgreSQL"), ("mysql", "MySQL"), ("mongodb", "MongoDB")]),
-        ("Ferramentas", [("git", "Git"), ("github", "GitHub"), ("docker", "Docker"), ("intellijidea", "IntelliJ"), ("visualstudiocode", "VS Code"), ("postman", "Postman"), ("eclipseide", "Eclipse")]),
+        ("Qualidade", [("pytest", "pytest"), ("vitest", "Vitest"), ("playwright", "Playwright"), ("sonarqube", "SonarQube"), ("ruff", "Ruff"), ("biome", "Biome")]),
+        ("Infra", [("docker", "Docker"), ("githubactions", "Actions"), ("vercel", "Vercel"), ("prometheus", "Prometheus"), ("grafana", "Grafana")]),
+        ("Ferramentas", [("claudecode", "Claude Code"), ("git", "Git"), ("github", "GitHub"), ("intellijidea", "IntelliJ"), ("visualstudiocode", "VS Code"), ("postman", "Postman"), ("eclipseide", "Eclipse")]),
     ]
     rng = random.Random(5)
     passo, h = 122, 30 + 122 * len(grupos) + 14
@@ -306,10 +308,29 @@ def conquistas():
         corpo += poli([(x + 14, 16), (x + 484, 24), (x + 492, 186), (x + 8, 196)], f)
         corpo += estrela(x + 98, 108, 96, d, -8 + i * 18)
         corpo += texto("1º", x + 98, 134, 72, T["papel"], ANTON, "meio")
-        corpo += texto("lugar", x + 206, 84, 46, t, ANTON)
+        corpo += texto("lugar em 2025", x + 206, 84, 42, t, ANTON)
         corpo += texto(a, x + 206, 126, 31, t, CORPO, max_larg=272)
         corpo += texto(b, x + 206, 160, 31, t, CORPO, max_larg=272)
-    salvar("conquistas", 1000, 212, corpo, "Dois primeiros lugares em maratonas de programação")
+    corpo += poli([(6, 232), (994, 224), (984, 300), (18, 306)], T["cor"])
+    corpo += poli([(16, 224), (984, 230), (992, 292), (8, 298)], T["fundo"], f'stroke="{T["papel"]}" stroke-width="3"')
+    corpo += estrela(52, 261, 22, T["papel"], -10)
+    corpo += texto("Representante de sala titular do 1º ao 4º semestre", 92, 273, 35, T["papel"])
+    salvar("conquistas", 1000, 312, corpo, "Dois primeiros lugares em maratonas de programação em 2025 e representante de sala")
+
+
+def formacao():
+    blocos = [("Universidade Católica de Santos", "Ciência da Computação, 5º semestre"),
+              ("Programa de Formação AGER", "Concluído")]
+    corpo = ""
+    for i, (nome, det) in enumerate(blocos):
+        y = i * 142
+        f, t, d = (T["cor"], T["papel"], T["fundo"]) if i == 0 else (T["papel"], T["fundo"], T["cor"])
+        corpo += poli([(6, y + 24), (994, y + 8), (984, y + 130), (20, y + 136)], T["fundo"], f'stroke="{T["papel"]}" stroke-width="3"')
+        corpo += poli([(14, y + 12), (984, y + 20), (992, y + 122), (8, y + 128)], f)
+        corpo += estrela(74, y + 70, 42, d, -8 + i * 18)
+        corpo += texto(nome, 140, y + 68, 44, t, ANTON)
+        corpo += texto(det, 140, y + 106, 34, t)
+    salvar("formacao", 1000, 284, corpo, "Formação")
 
 
 def rodape():
@@ -378,7 +399,7 @@ def estatisticas(semanas):
 def tudo():
     banner()
     for arq, s, sem in [("t-projetos", "Projetos", 3), ("t-tecnologias", "Tecnologias", 8),
-                        ("t-conquistas", "Conquistas", 21), ("t-atividade", "Atividade", 14)]:
+                        ("t-formacao", "Formação", 33), ("t-conquistas", "Conquistas", 21), ("t-atividade", "Atividade", 14)]:
         titulo(arq, s, sem)
     botao("b-linkedin", "LinkedIn", "linkedin")
     botao("b-repos", "Repositórios", "github", True)
@@ -387,9 +408,10 @@ def tudo():
             ["Python", "FastAPI", "React", "TypeScript", "MongoDB", "RabbitMQ", "Docker"], 4)
     projeto("p-vitalis", "Vitalis", ["Gestão de clínicas médicas, com fila de prioridade", "pelo protocolo de Manchester."],
             ["Java 17", "Spring Boot", "Spring Security", "PostgreSQL", "React"], 9)
-    projeto("p-sentinela", "Sentinela", ["Gerenciamento de Segurança e Saúde do Trabalho (SST)."],
-            ["Java", "Struts 2", "Hibernate", "PostgreSQL", "Maven", "JSP"], 16)
+    projeto("p-screenmatch", "ScreenMatch", ["API de séries: busca os dados na OMDb, guarda no", "PostgreSQL e lista as melhores e os lançamentos."],
+            ["Java 17", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Maven"], 16)
     tecnologias()
+    formacao()
     conquistas()
     rodape()
 
