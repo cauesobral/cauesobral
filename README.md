@@ -54,8 +54,4 @@ Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, 
 
 <img src="assets/conquistas.svg" width="100%" alt="Primeiro lugar na XVIII Maratona de Programação Santo Scuderi e primeiro lugar na Maratona de Programação SBC, sede Santos">
 
-🎓 Participante do Programa de Formação AGER
-
-👨‍🏫 Representante de classe no 1º, 2º e 3º semestre
-
 <img src="assets/rodape.svg" width="100%" alt="Show me what you got!">
