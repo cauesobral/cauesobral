@@ -34,7 +34,7 @@ Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, 
 
 </details>
 
-<h2><img src="assets/t-projetos.svg" width="100%" alt="Projetos"></h2>
+<h3><img src="assets/t-projetos.svg" width="100%" alt="Projetos"></h3>
 
 <a href="https://github.com/cauesobral/harborflow"><img src="assets/p-harborflow.svg" width="100%" alt="HarborFlow: ajuda o operador portuário a decidir qual navio atracar, em qual berço e quando. Python, FastAPI, React, TypeScript, MongoDB, RabbitMQ e Docker."></a>
 
@@ -42,15 +42,15 @@ Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, 
 
 <img src="assets/p-sentinela.svg" width="100%" alt="Sentinela: gerenciamento de Segurança e Saúde do Trabalho (SST). Java, Struts 2, Hibernate, PostgreSQL, Maven e JSP.">
 
-<h2><img src="assets/t-atividade.svg" width="100%" alt="Atividade"></h2>
+<h3><img src="assets/t-atividade.svg" width="100%" alt="Atividade"></h3>
 
 <img src="assets/estatisticas.svg" width="100%" alt="Contribuições no GitHub nos últimos 12 meses, semana a semana">
 
-<h2><img src="assets/t-tecnologias.svg" width="100%" alt="Tecnologias"></h2>
+<h3><img src="assets/t-tecnologias.svg" width="100%" alt="Tecnologias"></h3>
 
 <img src="assets/tecnologias.svg" width="100%" alt="Linguagens: Java, Python, C++ e C. Back-end: Spring, Hibernate, Maven, FastAPI e RabbitMQ. Front-end: React, TypeScript e JavaScript. Dados: PostgreSQL, MySQL e MongoDB. Ferramentas: Git, GitHub, Docker, IntelliJ, VS Code, Postman e Eclipse.">
 
-<h2><img src="assets/t-conquistas.svg" width="100%" alt="Conquistas"></h2>
+<h3><img src="assets/t-conquistas.svg" width="100%" alt="Conquistas"></h3>
 
 <img src="assets/conquistas.svg" width="100%" alt="Primeiro lugar na XVIII Maratona de Programação Santo Scuderi e primeiro lugar na Maratona de Programação SBC, sede Santos">
 

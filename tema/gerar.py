@@ -160,7 +160,7 @@ def salvar(nome, w, h, corpo, titulo, estilo=""):
 
 # ---------- peças ----------
 
-def carta(desenho, rotulo, fundo, tinta):
+def carta(desenho, rotulo, fundo, dx=0):
     """Carta 180x290 centrada na origem."""
     x, y = -90, -145
     return (f'<rect x="{x + 7}" y="{y + 9}" width="180" height="290" rx="8" fill="{T["sombra"]}"/>'
@@ -168,7 +168,7 @@ def carta(desenho, rotulo, fundo, tinta):
             f'<rect x="{x + 9}" y="{y + 9}" width="162" height="272" rx="3" fill="{fundo}"/>'
             + desenho
             + poli([(-81, 88), (81, 78), (81, 136), (-81, 136)], T["papel"])
-            + texto(rotulo, 0, 124, 34, T["fundo"], ANTON, "meio"))
+            + texto(rotulo, dx, 124, 34, T["fundo"], ANTON, "meio"))
 
 
 def desenho_gato():
@@ -215,15 +215,15 @@ def banner():
         + reticula(690, 14, 24, 13, 14, T["cor"], -1)
         + estrela(944, 330, 74, T["cor"], 14) + estrela(944, 330, 48, T["fundo"], 14) + estrela(944, 330, 26, T["cor"], 14)
         + "</g>"
-        + f'<g transform="translate(98 222) rotate(-11) scale(.9)">{carta(desenho_gato(), "Backend", T["sombra"], 0)}</g>'
-        + f'<g transform="translate(362 226) rotate(10) scale(.9)">{carta(desenho_trofeu(), "Maratonas", T["cor"], 0)}</g>'
-        + f'<g transform="translate(230 208) rotate(-2) scale(1.06)">{carta(desenho_mascara(), "Full stack", T["fundo"], 0)}</g>'
+        + f'<g transform="translate(98 222) rotate(-11) scale(.9)">{carta(desenho_gato(), "Java", T["sombra"], -44)}</g>'
+        + f'<g transform="translate(362 226) rotate(10) scale(.9)">{carta(desenho_trofeu(), "1º", T["cor"], 48)}</g>'
+        + f'<g transform="translate(230 208) rotate(-2) scale(1.06)">{carta(desenho_mascara(), "Full stack", T["fundo"])}</g>'
         + nome1 + nome2
         + '<g transform="rotate(-2 660 366)">'
         + poli([(470, 338), (892, 334), (880, 390), (478, 386)], T["papel"])
         + texto("Full stack com foco em back-end Java", 680, 374, 34, T["fundo"], CORPO, "meio", 388)
         + "</g>")
-    css = ("@keyframes l{0%{transform:scale(1.7) rotate(14deg)}100%{transform:none}}"
+    css = ("@keyframes l{0%{transform:scale(1.3) rotate(10deg)}100%{transform:none}}"
            "@keyframes r{to{transform:rotate(360deg)}}"
            ".l{transform-box:fill-box;transform-origin:center;animation:l .28s cubic-bezier(.2,1.4,.5,1) both}"
            ".r{transform-origin:215px 215px;animation:r 120s linear infinite}")
@@ -346,7 +346,7 @@ def maior_sequencia(valores):
 
 def estatisticas(semanas):
     valores = [n for s in semanas for _, n in s]
-    numeros = [(sum(valores), "contribuições"), (sum(v > 0 for v in valores), "dias ativos"),
+    numeros = [(sum(valores), "contribuições em 12 meses"), (sum(v > 0 for v in valores), "dias ativos"),
                (maior_sequencia(valores), "dias seguidos, o recorde")]
     h = 330
     corpo = (poli([(4, 26), (996, 6), (986, h - 4), (20, h - 16)], T["cor"])
