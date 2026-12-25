@@ -1,0 +1,44 @@
+name: Estatísticas do perfil
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # 3h17 em Brasília
+  workflow_dispatch:
+  push:
+    paths:
+      - "tema/**"
+      - ".github/workflows/estatisticas.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estatisticas-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  TEMA: p5
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: tema/requirements.txt
+      - run: pip install -r tema/requirements.txt
+      - run: python tema/gerar.py --stats --tema "$TEMA"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publicar se mudou
+        run: |
+          git add assets/estatisticas.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: atualiza estatísticas do perfil"
+          git push
