@@ -58,4 +58,4 @@ Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, 
 
 👨‍🏫 Representante de classe no 1º, 2º e 3º semestre
 
-<img src="assets/rodape.svg" width="100%" alt="Burn my dread">
+<img src="assets/rodape.svg" width="100%" alt="Show me what you got!">
