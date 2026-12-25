@@ -1,141 +1,61 @@
 <div align="center">
 
-# Olá! Meu nome é Cauê 👋
+<img src="assets/banner.svg" width="100%" alt="Cauê Sobral, desenvolvedor full stack com foco em back-end Java">
 
-### Desenvolvedor de Software Full Stack | Estudante de Ciência da Computação 
+<a href="https://www.linkedin.com/in/cauersobral/"><img src="assets/b-linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://github.com/cauesobral?tab=repositories"><img src="assets/b-repos.svg" width="32%" alt="Repositórios"></a>
+<a href="https://harborflow-seven.vercel.app"><img src="assets/b-demo.svg" width="32%" alt="Ver demonstração do HarborFlow"></a>
 
-Apaixonado por tecnologia, arquitetura de software e resolução de problemas.
+</div>
 
+Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, participo do **Programa de Formação AGER** e desenvolvo software full stack, com foco em **back-end Java**. Gosto de arquitetura de software e de resolver problemas, inclusive em maratonas de programação.
+
+<details>
+<summary><b>🃏 Mais sobre mim</b></summary>
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cauersobral/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cauesobral)
+**O que busco:** atuar como desenvolvedor full stack ou back-end e evoluir para posições de alta responsabilidade técnica.
 
-</div>
+**Estudando agora**
 
----
+- Java 17+, Spring Framework, Struts 2 e Hibernate
+- PostgreSQL e Docker
+- Testes com JUnit 5 e Mockito
+- Arquitetura de software, SOLID e design patterns
+- Arch Linux e outras distribuições, por hobby
 
-# 👨‍💻 Sobre mim
-
-🎓 Estudante de **Ciência da Computação** na **Universidade Católica de Santos (UNISANTOS)**
-
-🚀 Participante do **Programa de Formação AGER**
-
-💻 Desenvolvedor Full Stack, mas focado em desenvolvimento **Back-end Java**
-
-📚 Estudando continuamente arquitetura de software, boas práticas e desenvolvimento corporativo
-
-🎯 Objetivo: atuar como Desenvolvedor Full Stack ou Back-end e evoluir para posições de alta responsabilidade técnica.
-
----
-
-# 🚀 Tecnologias
-
-### Linguagens
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript" />
-
-</p>
-
-### Back-end
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
-
-</p>
-
-### Banco de Dados
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb" />
-
-</p>
-
-### Ferramentas
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman,eclipse" />
-
-</p>
-
----
-
-# 📂 Projetos em Destaque
-
-## 🛡 Sentinela
-
-Sistema para gerenciamento de Segurança e Saúde do Trabalho (SST).
-
-### Tecnologias
-
-- Java
-- Struts 2
-- Hibernate
-- PostgreSQL
-- Maven
-- JSP
-
----
-
-## ❤️ Vitalis API
-
-API REST para gerenciamento de pacientes e consultas.
-
-### Tecnologias
-
-- Java
-- Spring Boot
-- PostgreSQL
-- JPA/Hibernate
-- Maven
-
----
-</div>
-
-# 🎯 Atualmente estudando
-
-- Java 17+
-- Struts 2
-- Spring Framework
-- Hibernate
-- PostgreSQL
-- Docker
-- JUnit 5
-- Mockito
-- Arquitetura de Software
-- SOLID
-- Design Patterns
-- Arch Linux e demais distribuições do Linux (Hobby)
-
----
-
-# 🏅 Conquistas
-
-🥇 1º Lugar — XVIII Maratona de Programação Santo Scuderi
-
-🥇 1º Lugar — Maratona de Programação SBC (Sede Santos)
-
-🎓 Participar do Programa de Formação AGER
-
-👨‍🏫 Representante de Classe (1º, 2º e 3º Semestre)
-
----
-
-# 📚 Objetivos para 2026
+**Próximos objetivos**
 
 - Concluir o Programa de Formação AGER
 - Ingressar no mercado de trabalho como desenvolvedor de software
-- Evoluir hard-skills e soft-skills.
-- Desenvolver projetos completos utilizando Java e React.js
+- Desenvolver projetos completos com Java e React
 - Consolidar conhecimentos em arquitetura de software
+- Evoluir hard skills e soft skills
 
----
+</details>
 
-<div align="center">
+<h3><img src="assets/t-projetos.svg" width="100%" alt="Projetos"></h3>
 
-</div>
+<a href="https://github.com/cauesobral/harborflow"><img src="assets/p-harborflow.svg" width="100%" alt="HarborFlow: ajuda o operador portuário a decidir qual navio atracar, em qual berço e quando. Python, FastAPI, React, TypeScript, MongoDB, RabbitMQ e Docker."></a>
+
+<a href="https://github.com/cauesobral/vitalis-backend"><img src="assets/p-vitalis.svg" width="100%" alt="Vitalis: gestão de clínicas médicas, com fila de prioridade pelo protocolo de Manchester. Java 17, Spring Boot, Spring Security, PostgreSQL e React."></a>
+
+<img src="assets/p-sentinela.svg" width="100%" alt="Sentinela: gerenciamento de Segurança e Saúde do Trabalho (SST). Java, Struts 2, Hibernate, PostgreSQL, Maven e JSP.">
+
+<h3><img src="assets/t-atividade.svg" width="100%" alt="Atividade"></h3>
+
+<img src="assets/estatisticas.svg" width="100%" alt="Contribuições no GitHub nos últimos 12 meses, semana a semana">
+
+<h3><img src="assets/t-tecnologias.svg" width="100%" alt="Tecnologias"></h3>
+
+<img src="assets/tecnologias.svg" width="100%" alt="Linguagens: Java, Python, C++ e C. Back-end: Spring, Hibernate, Maven, FastAPI e RabbitMQ. Front-end: React, TypeScript e JavaScript. Dados: PostgreSQL, MySQL e MongoDB. Ferramentas: Git, GitHub, Docker, IntelliJ, VS Code, Postman e Eclipse.">
+
+<h3><img src="assets/t-conquistas.svg" width="100%" alt="Conquistas"></h3>
+
+<img src="assets/conquistas.svg" width="100%" alt="Primeiro lugar na XVIII Maratona de Programação Santo Scuderi e primeiro lugar na Maratona de Programação SBC, sede Santos">
+
+🎓 Participante do Programa de Formação AGER
+
+👨‍🏫 Representante de classe no 1º, 2º e 3º semestre
+
+<img src="assets/rodape.svg" width="100%" alt="Burn my dread">
