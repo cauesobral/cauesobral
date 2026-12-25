@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Cauê Sobral, desenvolvedor full stack com foco em back-end Java">
+<img src="assets/banner.svg" width="100%" alt="Cauê Sobral, engenheiro de software full stack">
 
 <a href="https://www.linkedin.com/in/cauersobral/"><img src="assets/b-linkedin.svg" width="32%" alt="LinkedIn"></a>
 <a href="https://github.com/cauesobral?tab=repositories"><img src="assets/b-repos.svg" width="32%" alt="Repositórios"></a>
@@ -8,29 +8,22 @@
 
 </div>
 
-Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, participo do **Programa de Formação AGER** e desenvolvo software full stack, com foco em **back-end Java**. Gosto de arquitetura de software e de resolver problemas, inclusive em maratonas de programação.
+Olá! Eu sou o Cauê 👋 Sou engenheiro de software full stack, com foco em **Java, Spring, TypeScript e React**. Trabalho como desenvolvedor de software trainee na **SOC** e estudo **Ciência da Computação** na **UNISANTOS**. Gosto de arquitetura de software e de desenvolvimento com IA.
 
 <details>
 <summary><b>🃏 Mais sobre mim</b></summary>
 <br>
 
-**O que busco:** atuar como desenvolvedor full stack ou back-end e evoluir para posições de alta responsabilidade técnica.
+**O que busco:** crescer como engenheiro de software full stack e chegar a posições de alta responsabilidade técnica.
+
+**Como trabalho com IA:** nos meus projetos, a maior parte do código é escrita com o Claude Code, e eu cuido da engenharia: arquitetura, decisões técnicas e revisão. Também integro modelos de IA aos sistemas que desenvolvo.
 
 **Estudando agora**
 
-- Java 17+, Spring Framework, Struts 2 e Hibernate
-- PostgreSQL e Docker
-- Testes com JUnit 5 e Mockito
-- Arquitetura de software, SOLID e design patterns
+- Mensageria com RabbitMQ e Kafka
+- Integração com IA
+- Concorrência
 - Arch Linux e outras distribuições, por hobby
-
-**Próximos objetivos**
-
-- Concluir o Programa de Formação AGER
-- Ingressar no mercado de trabalho como desenvolvedor de software
-- Desenvolver projetos completos com Java e React
-- Consolidar conhecimentos em arquitetura de software
-- Evoluir hard skills e soft skills
 
 </details>
 
@@ -40,7 +33,7 @@ Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, 
 
 <a href="https://github.com/cauesobral/vitalis-backend"><img src="assets/p-vitalis.svg" width="100%" alt="Vitalis: gestão de clínicas médicas, com fila de prioridade pelo protocolo de Manchester. Java 17, Spring Boot, Spring Security, PostgreSQL e React."></a>
 
-<img src="assets/p-sentinela.svg" width="100%" alt="Sentinela: gerenciamento de Segurança e Saúde do Trabalho (SST). Java, Struts 2, Hibernate, PostgreSQL, Maven e JSP.">
+<a href="https://github.com/cauesobral/screenmatch-web"><img src="assets/p-screenmatch.svg" width="100%" alt="ScreenMatch: API de séries que busca os dados na OMDb, guarda no PostgreSQL e lista as melhores e os lançamentos. Java 17, Spring Boot, Spring Data JPA, PostgreSQL e Maven."></a>
 
 <h3><img src="assets/t-atividade.svg" width="100%" alt="Atividade"></h3>
 
@@ -48,10 +41,14 @@ Olá! Eu sou o Cauê 👋 Estudo **Ciência da Computação** na **UNISANTOS**, 
 
 <h3><img src="assets/t-tecnologias.svg" width="100%" alt="Tecnologias"></h3>
 
-<img src="assets/tecnologias.svg" width="100%" alt="Linguagens: Java, Python, C++ e C. Back-end: Spring, Hibernate, Maven, FastAPI e RabbitMQ. Front-end: React, TypeScript e JavaScript. Dados: PostgreSQL, MySQL e MongoDB. Ferramentas: Git, GitHub, Docker, IntelliJ, VS Code, Postman e Eclipse.">
+<img src="assets/tecnologias.svg" width="100%" alt="Linguagens: Java, TypeScript, Python, JavaScript, C++ e C. Back-end: Spring, Hibernate, Maven, FastAPI, Pydantic e RabbitMQ. Front-end: React, React Query, Tailwind e Vite. Dados: PostgreSQL, MySQL e MongoDB. Qualidade: pytest, Vitest, Playwright, SonarQube, Ruff e Biome. Infra: Docker, GitHub Actions, Vercel, Prometheus e Grafana. Ferramentas: Claude Code, Git, GitHub, IntelliJ, VS Code, Postman e Eclipse.">
+
+<h3><img src="assets/t-formacao.svg" width="100%" alt="Formação"></h3>
+
+<img src="assets/formacao.svg" width="100%" alt="Universidade Católica de Santos: Ciência da Computação, 5º semestre. Programa de Formação AGER: concluído.">
 
 <h3><img src="assets/t-conquistas.svg" width="100%" alt="Conquistas"></h3>
 
-<img src="assets/conquistas.svg" width="100%" alt="Primeiro lugar na XVIII Maratona de Programação Santo Scuderi e primeiro lugar na Maratona de Programação SBC, sede Santos">
+<img src="assets/conquistas.svg" width="100%" alt="Primeiro lugar em 2025 na XVIII Maratona de Programação Santo Scuderi e na Maratona de Programação SBC, sede Santos. Representante de sala titular do 1º ao 4º semestre.">
 
-<img src="assets/rodape.svg" width="100%" alt="Show me what you got!">
+<img src="assets/rodape.svg" width="100%" alt="Go Beyond!">
